@@ -6,7 +6,7 @@ title: Talia Olsen's CV
 Data Scientist, Analyst, University of Utah.
 
 <div id="webaddress">
-<a href="taliamo@byui.edu">talia@utah.edu</a>
+<a href="taliamo@byui.edu">taliamo@byui.edu</a>
 | <a href="https://github.com/byuidatascience/datascience_portfolio/blob/gh-pages/resume.pdf">Download PDF</a>
 </div>
 
